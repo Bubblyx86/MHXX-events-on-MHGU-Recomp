@@ -90,4 +90,4 @@ Restored equipment requires the corresponding event tickets and additional craft
 - **F Magical Baton** currently uses a temporary appearance while its original glowing material is being adapted.
 - Restored MHXX textures retain their original Nintendo 3DS resolution.
 
-Note : If you have any issue, add me on discord : **bubblyak**
+Note : If you have any issue, you can contact me on discord : **bubblyak**
