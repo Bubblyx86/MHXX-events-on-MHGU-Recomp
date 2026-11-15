@@ -1,0 +1,1096 @@
+{
+  "version": "1.1.1",
+  "status": "PREPARED_OFFLINE_AWAITING_USER_GAME_CLOSE",
+  "mod_folder": "mhxx-usj-restoration",
+  "build_id": "fb08f1d20fd1204fe7070672777f869b",
+  "quests": [
+    {
+      "id": 1010005,
+      "catalog": 725,
+      "flag_offset": 45828,
+      "flag_mask": 1,
+      "path": "quests/1010005.bin",
+      "sha256": "b3811ab29726bcef5fcbb7bc73575f4012729ed1cc90bbf98096a2c6df54c2c9",
+      "title": "USJ: Dance of Two Kirin"
+    },
+    {
+      "id": 1010001,
+      "catalog": 637,
+      "flag_offset": 45817,
+      "flag_mask": 1,
+      "path": "quests/1010001.bin",
+      "sha256": "471f2f91577ed97dca6d41b3a2a2be83a293f74d1c93b4af551bc03d9ddc41a8",
+      "title": "USJ: Giant Glavenus Showdown"
+    },
+    {
+      "id": 1010002,
+      "catalog": 638,
+      "flag_offset": 45817,
+      "flag_mask": 2,
+      "path": "quests/1010002.bin",
+      "sha256": "7221276072adf3b0a499f5955585b0d1947033ba5664e697ab8aae78441acfd4",
+      "title": "Sanrio: Let's Get Lazy"
+    },
+    {
+      "id": 1010003,
+      "catalog": 639,
+      "flag_offset": 45817,
+      "flag_mask": 4,
+      "path": "quests/1010003.bin",
+      "sha256": "dff07b922cbe7b4c77befc2c9ae0b3b9a19963de2406f0bd2c8d50a6d6527a5a",
+      "title": "Capcom: Burning Spirits"
+    },
+    {
+      "id": 1010173,
+      "catalog": 727,
+      "flag_offset": 45828,
+      "flag_mask": 4,
+      "path": "quests/1010173.bin",
+      "sha256": "be068141606d834fcab4bdb411108261684e456b7a5af27b2781d3be39daa601",
+      "title": "USJ: Trail of the Shining Star"
+    },
+    {
+      "id": 1010169,
+      "catalog": 728,
+      "flag_offset": 45828,
+      "flag_mask": 8,
+      "path": "quests/1010169.bin",
+      "sha256": "b5b39305b630247f2f6ccbecbe33cd9125c416a346eeea628402e6beb25753f3",
+      "title": "Sanrio: Embraced by Crimson Flames"
+    },
+    {
+      "id": 1010113,
+      "catalog": 653,
+      "flag_offset": 45819,
+      "flag_mask": 1,
+      "path": "quests/1010113.bin",
+      "sha256": "1d64ee367dc0e85f7a6294611377d99300e0480f9ef89e86bad22559ae905c01",
+      "title": "USJ: A Splendid Dance"
+    },
+    {
+      "id": 1010114,
+      "catalog": 654,
+      "flag_offset": 45819,
+      "flag_mask": 2,
+      "path": "quests/1010114.bin",
+      "sha256": "03fc246aba3406527ee822e0bd8deb5cd02cb2bd89a75e352584ece5ca6b178a",
+      "title": "USJ: Surging Lightning, Raging Flames"
+    },
+    {
+      "id": 1010115,
+      "catalog": 655,
+      "flag_offset": 45819,
+      "flag_mask": 4,
+      "path": "quests/1010115.bin",
+      "sha256": "33ab3b1de9daf40759ef1fdfb908262329b465d5f51192db7f6cbe9ee5d256ca",
+      "title": "USJ: A Dream of Ice and Fire"
+    },
+    {
+      "id": 1010116,
+      "catalog": 656,
+      "flag_offset": 45819,
+      "flag_mask": 8,
+      "path": "quests/1010116.bin",
+      "sha256": "5699a65917b1edf31eb5593d7942ae89f25ad281ed93c4a573de917d894397a0",
+      "title": "Sanrio: Save the Fish!"
+    },
+    {
+      "id": 1010117,
+      "catalog": 657,
+      "flag_offset": 45819,
+      "flag_mask": 16,
+      "path": "quests/1010117.bin",
+      "sha256": "87f507dcccebcc2c5faa31a9cbd0a71e2cf267a4cb27fbfb63b96ebca3219691",
+      "title": "Macross Delta: New Valkyries"
+    },
+    {
+      "id": 1110113,
+      "catalog": 794,
+      "flag_offset": 45836,
+      "flag_mask": 32,
+      "path": "quests/1110113.bin",
+      "sha256": "b307381b0adc77212f4be72763575b6ed2676af27924e7763b023464efd137d6",
+      "title": "Sanrio: Let's Get Lazy, Meow"
+    },
+    {
+      "id": 1011003,
+      "catalog": 737,
+      "flag_offset": 45829,
+      "flag_mask": 16,
+      "path": "quests/1011003.bin",
+      "sha256": "12a55fa6968e6fe90a15940ee9bed265d5ae27e742d3e63526d49a0f97613608",
+      "title": "Hunter x Hunter: The Final Exam"
+    },
+    {
+      "id": 1011009,
+      "catalog": 742,
+      "flag_offset": 45830,
+      "flag_mask": 2,
+      "path": "quests/1011009.bin",
+      "sha256": "fef1da3f41876e9d93e9f1f5b005da217bf29489cacb2b6ef95924edec50584a",
+      "title": "USJ: Storm over the Sacred Pinnacle"
+    },
+    {
+      "id": 1111007,
+      "catalog": 784,
+      "flag_offset": 45835,
+      "flag_mask": 8,
+      "path": "quests/1111007.bin",
+      "sha256": "08b694f7277a318eeffba64090364b308c661f5942d552e59a4d3aab8e9654a5",
+      "title": "USJ: Rampaging Horns"
+    }
+  ],
+  "files": {
+    "romfs/nativeNX/loc/arc/quest/q1010005.arc": {
+      "bytes": 34493,
+      "sha256": "b3c118c3ab500aa75dce03b3afd9770e14ed5b4b7f2799bffa8e7dae6c12666c"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010001.arc": {
+      "bytes": 34748,
+      "sha256": "4db03f4205c192f3b4539914b7724f82007f761352f232f5832e1ab781c15dfd"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010002.arc": {
+      "bytes": 34563,
+      "sha256": "79888a650a68e52a6bf8c09a12aaddf0130e95cf3508b96cd04692986647a77f"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010003.arc": {
+      "bytes": 34503,
+      "sha256": "194f5a0c22961539c0881a829af229ea84043629ffaf488fa29988d729b2bdc8"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010173.arc": {
+      "bytes": 34683,
+      "sha256": "744ebec5387ffcddbe6957c8435e700cfa1cb675b74b050b49f84979faa25e7d"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010169.arc": {
+      "bytes": 34748,
+      "sha256": "75c6ac1040c7a7d96b53f47aae5450672efa16b58b34edad97bab61607418aea"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010113.arc": {
+      "bytes": 34708,
+      "sha256": "8408d4dfba04c6d9bec1d5226b6703238a80bcc08803d3db52aaead803e4ff2a"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010114.arc": {
+      "bytes": 34828,
+      "sha256": "60517983ebc0adb6b53cc3a46d2c3531f6d2c377b17b0b0aafb39b875339e516"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010115.arc": {
+      "bytes": 34713,
+      "sha256": "075397237f8ce7ac6447ab3146483288253079720591b00dd83580dbdc92d52c"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010116.arc": {
+      "bytes": 34473,
+      "sha256": "0c0be12c2cda1b915918e42c7fafd34c9e91fd846c97b4454b60e86c88872992"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010117.arc": {
+      "bytes": 34623,
+      "sha256": "233e884506a4a73e0a3da7e92c48844c2fc2cdb6c9ffcb8a369867e862c4c8ac"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1110113.arc": {
+      "bytes": 34488,
+      "sha256": "9f45ed7bda34a01fb6a9bcb48c364b87c75ee83145969d77c15d18f976254667"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1011003.arc": {
+      "bytes": 34713,
+      "sha256": "8fba46d3efff49ced2a9ff7da52dfbefcbfc03d80be7393f362b3ecea60ed464"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1011009.arc": {
+      "bytes": 34718,
+      "sha256": "dc60c41c2307e039374c1795b912df17bcce5bf96cd4d103d9187799bcd09b2d"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1111007.arc": {
+      "bytes": 34548,
+      "sha256": "23b56134ab19fbc5515c9550054cb2e8fa5e7bd4b158ed90da8340f3b6889f1b"
+    },
+    "romfs/nativeNX/loc/arc/resident.arc": {
+      "bytes": 94046,
+      "sha256": "e955cf2fa85fb81e804763442e567ddcb59b9caf72bb34db0583b21566c13597"
+    },
+    "romfs/nativeNX/eng/arc/resident_eng.arc": {
+      "bytes": 354625,
+      "sha256": "997330b0824313e9b3590ae6e052e4dd0ac3aebede27f4b0a922fa85f2782bc8"
+    },
+    "romfs/nativeNX/fre/arc/resident_fre.arc": {
+      "bytes": 337625,
+      "sha256": "8cfd44043c65c0ee07ef9b054963b26b5fd37ede504a98d30bdf6a5a0ddae26f"
+    },
+    "romfs/nativeNX/ger/arc/resident_ger.arc": {
+      "bytes": 361858,
+      "sha256": "3b8e54e54c369fb9c1850f1ab0dba0fedee3a8b7575b07063d46542f6e59535a"
+    },
+    "romfs/nativeNX/ita/arc/resident_ita.arc": {
+      "bytes": 342972,
+      "sha256": "ebc38edf06eb3712a86a128cbe22a4f37753621f6e6d9bedd6bd494b8b2262e1"
+    },
+    "romfs/nativeNX/spa/arc/resident_spa.arc": {
+      "bytes": 347183,
+      "sha256": "12d03552f1fe974b0bf1c0dc59b18f5ac64aa75037665e131789d0c712692e9f"
+    },
+    "romfs/nativeNX/arc/weapon/w11/163.arc": {
+      "bytes": 128100,
+      "sha256": "44e48a4a0eedb54376a2c864e889138603d58ef67d52c651f53ec62dacac6045"
+    },
+    "manifest.txt": {
+      "bytes": 50,
+      "sha256": "fee9d88783ef40c74266484fdc53555fa7d2458e2a9ea02af7dfb1e8b5546e0c"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/arm.arc": {
+      "bytes": 69890,
+      "sha256": "e9cc94ce848a4efe0373c16403599e645d558f90cb21bfa150aec7925f7c014d"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/body.arc": {
+      "bytes": 89110,
+      "sha256": "2901a0af38088c194ae1791fee108577558370f7bb930553aa432122bde5fd50"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/helm.arc": {
+      "bytes": 59560,
+      "sha256": "dfea9612d93f6f659e79b3b12176f390e59c573b6068ab0af557c8d39ee954a4"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/leg.arc": {
+      "bytes": 82131,
+      "sha256": "6e5d65175b969b3fe848bf50dd4b7a9dcf02dfba9b9ba3e6e77a29acc3c5b56e"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/wst.arc": {
+      "bytes": 79804,
+      "sha256": "a6ca3fc003afde557432f1c611a8e4346132a627f36a898c077e7ff83bc1c4a6"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/arm.arc": {
+      "bytes": 80843,
+      "sha256": "1f3250845a67e75d3ac7424e09cc01e66f9e6695f78644a013a4143451e67e48"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/body.arc": {
+      "bytes": 92781,
+      "sha256": "fb6783331e3382bc11f6314c6c1960f1ca6b477abd191fba10b36bbc80253821"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/helm.arc": {
+      "bytes": 71973,
+      "sha256": "66b1744673a071feffe773bb5994e0b95bbdbec2d21da3bbc16fc65df1b4c025"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/leg.arc": {
+      "bytes": 91256,
+      "sha256": "9e478aa75a2e582f333d3a405ee379e2fc273f3f3f0ae8bfb0538acc3a75a1ce"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/wst.arc": {
+      "bytes": 75881,
+      "sha256": "9e64dd49c7dbb4a1739f02899b1e0fb75f8243f2d0924ce21d4840528d288830"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/arm.arc": {
+      "bytes": 79284,
+      "sha256": "07ec7c21776d2ece175e53f7d7493841066f4384214306669f7db53a05d6a950"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/body.arc": {
+      "bytes": 93594,
+      "sha256": "fcc092b73c1fa7f9804b8713a17cf04ae95429243e5c9c294c53dab394aae0df"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/helm.arc": {
+      "bytes": 63134,
+      "sha256": "4f2aec582b5b98e71cc8b1449d9909afa9e95b96a1d0c88440675ebed669392d"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/leg.arc": {
+      "bytes": 85639,
+      "sha256": "f3cf0dc86a4d9468277b1a7507d7f70c754a27a068c683f29334db2a920f0cbd"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/wst.arc": {
+      "bytes": 82566,
+      "sha256": "34f51248f06e7cc6c5ef7655412855be19ff0531fda389e030ed2e98b831c6dc"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/arm.arc": {
+      "bytes": 79918,
+      "sha256": "fdda3373cf22374d5f6c00ab9afee2309a24ea1936934f7b359d29817520364e"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/body.arc": {
+      "bytes": 110175,
+      "sha256": "0d47da5f01a8f6d12e5178ae3ec3ff03864ddfb85c7dc2bde51487418a37a07c"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/helm.arc": {
+      "bytes": 78743,
+      "sha256": "a1d928bb9f73541d852f583d52ad86e3ff550d49b4d2b5420d07ee3b52a55fa2"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/leg.arc": {
+      "bytes": 99349,
+      "sha256": "f1909b4d50377f1b18752bec7c31326da8dc2140be972e94831aeedfe841af8e"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/wst.arc": {
+      "bytes": 84797,
+      "sha256": "38e399a480b6dccb829ed082b09976f28472dfc2a46b83d91f06de3f9cc5cb1d"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/arm.arc": {
+      "bytes": 56086,
+      "sha256": "41b448d3815900eb5adc1184158a990fd63e5c17836f8f5acded23dbac0189ef"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/body.arc": {
+      "bytes": 64432,
+      "sha256": "a11bf0818f1d36823c76d34a109b98acce6405c6451509a6c42283469d818021"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/helm.arc": {
+      "bytes": 51488,
+      "sha256": "f6c821db1046382aecde883c600987e58043ad1e0ea86928469549a6dcd53016"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/leg.arc": {
+      "bytes": 59881,
+      "sha256": "7820cdd1ace57b892df88992e8e5019425aca529071511962c783b06bed8908e"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/arm.arc": {
+      "bytes": 91013,
+      "sha256": "c88ebd9c3cbab69692f3aa9bbea5134c4e3f1f20c20b1f87a463543267e19029"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/body.arc": {
+      "bytes": 96285,
+      "sha256": "970b3a8b6b14d7d56dccf0e45628b998c7607da417b61cf0c68a61527cacd778"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/helm.arc": {
+      "bytes": 99791,
+      "sha256": "e6242ef507225da2c15331c9bb0699fd525d511d4b5007a5bf5820e2dbbb4842"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/leg.arc": {
+      "bytes": 87433,
+      "sha256": "22d97da78e98a9faa55103191d847596ad53eb965ecf5c8a0a3561761f2306a4"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/wst.arc": {
+      "bytes": 85814,
+      "sha256": "c7e7a2ec8a06b7ef18d114159a86ec89c00ecfecfb669addbc63841f1e53f99e"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/arm.arc": {
+      "bytes": 50602,
+      "sha256": "dd02b1419e13a68505308a3069731a0c815410c5c4fe669b2b9658cfd6726f06"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/body.arc": {
+      "bytes": 63680,
+      "sha256": "be3cfdaa09472f7c3db65f13f406fae64493e16085fc4ab19389b2cba427ed77"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/helm.arc": {
+      "bytes": 62997,
+      "sha256": "7799088e9c7915c24221d7915511c0a65f154cca99b0a196e55fa44b7a23f933"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/leg.arc": {
+      "bytes": 67961,
+      "sha256": "268af6cb0dc404ed7248c0e7509cd2cae889a7fcd58ea58fc7ff41d6307a93ca"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/arm.arc": {
+      "bytes": 68588,
+      "sha256": "ea02950cbc6d64e4c4cd36c86d5d3a1529608d5f44e1739dea87b0ab83129937"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/body.arc": {
+      "bytes": 89098,
+      "sha256": "33048348591b3b057ea9a3603a5b04fbac48bdcf21c74397aa3754b81272a602"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/helm.arc": {
+      "bytes": 62202,
+      "sha256": "4d7c9a0f24f52a6ab360b4b1a0ea62d286b3f713188b8f82e30a710b3e72b5dc"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/leg.arc": {
+      "bytes": 75676,
+      "sha256": "ad6063c400af930276ebb818268ff10bb87808d38767f997c0a112fe725f118d"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/wst.arc": {
+      "bytes": 81531,
+      "sha256": "520b9eb2984d2aa9c42edfffa8ab1ee85f60651e229010b5625231db417c15d2"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/arm.arc": {
+      "bytes": 79784,
+      "sha256": "734af665bbc5bae6f524f098380177a36a5da9035dfd02e8c11e636c89a11278"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/body.arc": {
+      "bytes": 97511,
+      "sha256": "da534dc0945556c9b658bd86792aba86f9c339012cc1cfddbd0aac38a87c9509"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/helm.arc": {
+      "bytes": 79058,
+      "sha256": "8b871bfc98161894b876a20a8bd9302ac7d66608552f712f7e72bfe8a75131d6"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/leg.arc": {
+      "bytes": 87876,
+      "sha256": "9ce8e72afca8ea0b629db8c123719d6f43c52320333302385e2cbf84f7944928"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/wst.arc": {
+      "bytes": 77868,
+      "sha256": "2ddafadbd0992b7f298c1e668f372cf5b3fa32cc8d4fdb4ecba1fdd88587d003"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/arm.arc": {
+      "bytes": 84411,
+      "sha256": "69c5d560a8822f7e8b2737f52969396ed392f160b7097b8a4ab4a724074ac832"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/body.arc": {
+      "bytes": 98285,
+      "sha256": "fa899484c5f369ad0d99ed8dd77963b47b7b45bcc3470d157bb891188d8bb39a"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/helm.arc": {
+      "bytes": 79047,
+      "sha256": "fd81b303e3d63b5a6b1153cec4688f610b1b3fb3041072e9ca8674e6031498dc"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/leg.arc": {
+      "bytes": 86825,
+      "sha256": "5358a1503c8c3caa393245be970c5038853fc7d23f019502c1e4972c53a5702a"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/wst.arc": {
+      "bytes": 75148,
+      "sha256": "cc8e2e4a2dc84b089f619dd2ab43d7aaf53f7b23a17b30197eb20929b3deca58"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/arm.arc": {
+      "bytes": 82797,
+      "sha256": "5c23151898e4ed1008cc4b0ac4f1c5b763fe326d1946690ec57c55c4da2f575f"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/body.arc": {
+      "bytes": 100694,
+      "sha256": "bd2cfc36ab3159d6732b245a1535032d93c8b3c8b28070bf81ea171e0882e796"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/helm.arc": {
+      "bytes": 83340,
+      "sha256": "ea630512bb39105ad06238734f266ee76cd875ca86f86741949995cc1b16cc88"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/leg.arc": {
+      "bytes": 98381,
+      "sha256": "2f117aa876c734d6bab032fec6e7b8461fa6f8560418f309836f666524fe176d"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/wst.arc": {
+      "bytes": 84160,
+      "sha256": "a692dbd7b864d6d1c70a375945dc6efaf02d1047413c67fc9898fba19f5cc52a"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/arm.arc": {
+      "bytes": 54711,
+      "sha256": "fbcefa3801f35a373cf07d06915b0fdbd296f734389cbd673d5ed3af0009239c"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/body.arc": {
+      "bytes": 62521,
+      "sha256": "ef8fd60047a79254577b3a355e6b918d86dc2ebbbfdbc61625b34eca294a478a"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/helm.arc": {
+      "bytes": 51077,
+      "sha256": "dde2a6fabf27f5ab14156fb5b9b6050e5a9a73b6d1248c7c9f40366a5d9bdd2b"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/leg.arc": {
+      "bytes": 57515,
+      "sha256": "5194e3ee5919b562dfbf6248a43edf9f6cf7a3d7e759b736e467fd2280b51cb3"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/arm.arc": {
+      "bytes": 90287,
+      "sha256": "7e2ee060cc28a634af535a5a5b8bbb047a71ec5a3d779330ca0b35a72deb6b98"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/body.arc": {
+      "bytes": 96077,
+      "sha256": "80b23aaa8c54577595fabe4a02ec8cffe4eb5768c4b585acb033d57a7c0814de"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/helm.arc": {
+      "bytes": 95124,
+      "sha256": "526159e8281ca07bed8d102287035855291387e4825ffe0e0fb32f72e25c6325"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/leg.arc": {
+      "bytes": 79911,
+      "sha256": "f167df6f5dff3eabdd4abf17d22846373cda03d879ded257b6329957da61d4ee"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/wst.arc": {
+      "bytes": 80789,
+      "sha256": "f0af19aa0739ec3de358eacc25a18ca0062013b9dfeb0a34daa6eb6d22a2b578"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/arm.arc": {
+      "bytes": 52305,
+      "sha256": "d1d7f67e743f7fadc3d79e092ca9221801d2d2ecb19545e571b6acac27a3dc2f"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/body.arc": {
+      "bytes": 67459,
+      "sha256": "7b4b0d880b287dc9bec3fc176d6d96bd52edf73ee24612a5d052f85193a97a56"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/helm.arc": {
+      "bytes": 62848,
+      "sha256": "d66cc9ca7c275d186fe95a93c91157a3c1e3b58cff6ac941a3a89a553253ea4d"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/leg.arc": {
+      "bytes": 67112,
+      "sha256": "33c85beac12ab0fe637968ebf44a9d87974ef51d3942b6db07f1e794b64a6169"
+    },
+    "romfs/nativeNX/arc/weapon/w01/131.arc": {
+      "bytes": 134595,
+      "sha256": "0002f7456540e1076fe2112aff3926a0d461cf70698c9459dfbccd2449ee3282"
+    },
+    "romfs/nativeNX/arc/weapon/w07/075.arc": {
+      "bytes": 89792,
+      "sha256": "ef129491d6efffe6ff912e538f39554ed185d3e7c2320d54099c2cc350b19733"
+    },
+    "romfs/nativeNX/arc/weapon/w07/186.arc": {
+      "bytes": 122348,
+      "sha256": "c88766d6c185b8f7572fa1663d31047129a07a67738c5d0bafb78e23fdadc623"
+    },
+    "romfs/nativeNX/arc/weapon/w12/143.arc": {
+      "bytes": 89104,
+      "sha256": "51aaa3584f936e2528bcaa8d738148647fc709d245037073760998259b4e0366"
+    },
+    "romfs/nativeNX/arc/weapon/w14/015.arc": {
+      "bytes": 122280,
+      "sha256": "66f4fffb7e18998978519813903d0f01aae6218348bbe22db0d8174c25664645"
+    },
+    "romfs/nativeNX/arc/otomo/mod/167/w.arc": {
+      "bytes": 75547,
+      "sha256": "01f074aac1032e8b0246d02d5fd6bdafe482efe4815f42ce4455b0a22c92bf22"
+    },
+    "romfs/nativeNX/arc/otomo/mod/048/w.arc": {
+      "bytes": 77895,
+      "sha256": "eb1ae4a24034a08e99bedd81f4095d92927a248b8e272564ad5f398286621685"
+    },
+    "romfs/nativeNX/arc/otomo/mod/215/w.arc": {
+      "bytes": 81405,
+      "sha256": "97bf956907625e99264f2ba529757c1dbb5b0412d8fdd3c774cf28d625a0c481"
+    },
+    "romfs/nativeNX/arc/otomo/mod/167/h.arc": {
+      "bytes": 86239,
+      "sha256": "6f9bfa4209e1d345179d01f5fdbf4fed24b1e02c333fd0fa2a8df3f5fa29ade0"
+    },
+    "romfs/nativeNX/arc/otomo/mod/167/b.arc": {
+      "bytes": 92026,
+      "sha256": "3bbaa905195463c65881d1f2d190838c4fd5638315cf06c48e9d65b4b72f329a"
+    },
+    "romfs/nativeNX/arc/otomo/mod/048/h.arc": {
+      "bytes": 83913,
+      "sha256": "51e1b160cd5b46dbe16e8848e0cd320304d3ebd0afab4ad08c3a57bb70f0b308"
+    },
+    "romfs/nativeNX/arc/otomo/mod/048/b.arc": {
+      "bytes": 102664,
+      "sha256": "e244cde73ef3b492c02c570770e8a3acfef6a723d89c7a3cd1a8d659f1d1b1f1"
+    },
+    "romfs/nativeNX/arc/otomo/mod/103/h.arc": {
+      "bytes": 83346,
+      "sha256": "db7acc445c5b642fce1d4cd18a1544d52af91e099712729374ffa3590b0a0a75"
+    },
+    "romfs/nativeNX/arc/otomo/mod/103/b.arc": {
+      "bytes": 99516,
+      "sha256": "fd9c94459d4172b19fce9befed48b533099a682eb302dd86302498840635bdaf"
+    },
+    "romfs/nativeNX/arc/otomo/mod/215/h.arc": {
+      "bytes": 89141,
+      "sha256": "dbfe244fac6a73fb1b9cdd79410c004404c7cb40664f2af5d7d0c90c695726e6"
+    },
+    "romfs/nativeNX/arc/otomo/mod/215/b.arc": {
+      "bytes": 98257,
+      "sha256": "cf5726368de5fbfb9b0536fae30c95c96d3654d46c294651ff184f5256d3edf0"
+    }
+  },
+  "known_previous_twin_record_sha256": "c2d99be360ff5549009752c7430ba431d9ddb2b4e4be2c8b243befeed61bd8dd",
+  "substitute_models": [
+    {
+      "type": "otWeaponData",
+      "id": 266,
+      "model": 1
+    }
+  ],
+  "gameplay_quest_resources_unchanged": true,
+  "only_visual_references_changed_in_tables": true,
+  "text_policy": "English titles/objectives; original Japanese/Chinese descriptions; MHXX equipment names",
+  "remaining_validation": "Converted models, hair visibility, physics and materials require in-game visual testing",
+  "previous_files": {
+    "romfs/nativeNX/loc/arc/quest/q1010005.arc": {
+      "bytes": 34493,
+      "sha256": "b3c118c3ab500aa75dce03b3afd9770e14ed5b4b7f2799bffa8e7dae6c12666c"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010001.arc": {
+      "bytes": 34748,
+      "sha256": "4db03f4205c192f3b4539914b7724f82007f761352f232f5832e1ab781c15dfd"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010002.arc": {
+      "bytes": 34563,
+      "sha256": "79888a650a68e52a6bf8c09a12aaddf0130e95cf3508b96cd04692986647a77f"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010003.arc": {
+      "bytes": 34503,
+      "sha256": "194f5a0c22961539c0881a829af229ea84043629ffaf488fa29988d729b2bdc8"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010173.arc": {
+      "bytes": 34683,
+      "sha256": "744ebec5387ffcddbe6957c8435e700cfa1cb675b74b050b49f84979faa25e7d"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010169.arc": {
+      "bytes": 34748,
+      "sha256": "75c6ac1040c7a7d96b53f47aae5450672efa16b58b34edad97bab61607418aea"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010113.arc": {
+      "bytes": 34708,
+      "sha256": "8408d4dfba04c6d9bec1d5226b6703238a80bcc08803d3db52aaead803e4ff2a"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010114.arc": {
+      "bytes": 34828,
+      "sha256": "60517983ebc0adb6b53cc3a46d2c3531f6d2c377b17b0b0aafb39b875339e516"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010115.arc": {
+      "bytes": 34713,
+      "sha256": "075397237f8ce7ac6447ab3146483288253079720591b00dd83580dbdc92d52c"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010116.arc": {
+      "bytes": 34473,
+      "sha256": "0c0be12c2cda1b915918e42c7fafd34c9e91fd846c97b4454b60e86c88872992"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010117.arc": {
+      "bytes": 34623,
+      "sha256": "233e884506a4a73e0a3da7e92c48844c2fc2cdb6c9ffcb8a369867e862c4c8ac"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1110113.arc": {
+      "bytes": 34488,
+      "sha256": "9f45ed7bda34a01fb6a9bcb48c364b87c75ee83145969d77c15d18f976254667"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1011003.arc": {
+      "bytes": 34713,
+      "sha256": "8fba46d3efff49ced2a9ff7da52dfbefcbfc03d80be7393f362b3ecea60ed464"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1011009.arc": {
+      "bytes": 34718,
+      "sha256": "dc60c41c2307e039374c1795b912df17bcce5bf96cd4d103d9187799bcd09b2d"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1111007.arc": {
+      "bytes": 34548,
+      "sha256": "23b56134ab19fbc5515c9550054cb2e8fa5e7bd4b158ed90da8340f3b6889f1b"
+    },
+    "romfs/nativeNX/loc/arc/resident.arc": {
+      "bytes": 94046,
+      "sha256": "e955cf2fa85fb81e804763442e567ddcb59b9caf72bb34db0583b21566c13597"
+    },
+    "romfs/nativeNX/eng/arc/resident_eng.arc": {
+      "bytes": 354625,
+      "sha256": "997330b0824313e9b3590ae6e052e4dd0ac3aebede27f4b0a922fa85f2782bc8"
+    },
+    "romfs/nativeNX/fre/arc/resident_fre.arc": {
+      "bytes": 337625,
+      "sha256": "8cfd44043c65c0ee07ef9b054963b26b5fd37ede504a98d30bdf6a5a0ddae26f"
+    },
+    "romfs/nativeNX/ger/arc/resident_ger.arc": {
+      "bytes": 361858,
+      "sha256": "3b8e54e54c369fb9c1850f1ab0dba0fedee3a8b7575b07063d46542f6e59535a"
+    },
+    "romfs/nativeNX/ita/arc/resident_ita.arc": {
+      "bytes": 342972,
+      "sha256": "ebc38edf06eb3712a86a128cbe22a4f37753621f6e6d9bedd6bd494b8b2262e1"
+    },
+    "romfs/nativeNX/spa/arc/resident_spa.arc": {
+      "bytes": 347183,
+      "sha256": "12d03552f1fe974b0bf1c0dc59b18f5ac64aa75037665e131789d0c712692e9f"
+    },
+    "romfs/nativeNX/arc/weapon/w11/163.arc": {
+      "bytes": 128100,
+      "sha256": "44e48a4a0eedb54376a2c864e889138603d58ef67d52c651f53ec62dacac6045"
+    },
+    "manifest.txt": {
+      "bytes": 50,
+      "sha256": "4daea5eb474b797c97f0714801c662b8a21d877d92f7a419eee700774339d07c"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/arm.arc": {
+      "bytes": 69890,
+      "sha256": "e9cc94ce848a4efe0373c16403599e645d558f90cb21bfa150aec7925f7c014d"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/body.arc": {
+      "bytes": 89110,
+      "sha256": "2901a0af38088c194ae1791fee108577558370f7bb930553aa432122bde5fd50"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/helm.arc": {
+      "bytes": 59560,
+      "sha256": "dfea9612d93f6f659e79b3b12176f390e59c573b6068ab0af557c8d39ee954a4"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/leg.arc": {
+      "bytes": 82131,
+      "sha256": "6e5d65175b969b3fe848bf50dd4b7a9dcf02dfba9b9ba3e6e77a29acc3c5b56e"
+    },
+    "romfs/nativeNX/arc/player/com/f/247/wst.arc": {
+      "bytes": 79804,
+      "sha256": "a6ca3fc003afde557432f1c611a8e4346132a627f36a898c077e7ff83bc1c4a6"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/arm.arc": {
+      "bytes": 80843,
+      "sha256": "1f3250845a67e75d3ac7424e09cc01e66f9e6695f78644a013a4143451e67e48"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/body.arc": {
+      "bytes": 92781,
+      "sha256": "fb6783331e3382bc11f6314c6c1960f1ca6b477abd191fba10b36bbc80253821"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/helm.arc": {
+      "bytes": 71973,
+      "sha256": "66b1744673a071feffe773bb5994e0b95bbdbec2d21da3bbc16fc65df1b4c025"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/leg.arc": {
+      "bytes": 91256,
+      "sha256": "9e478aa75a2e582f333d3a405ee379e2fc273f3f3f0ae8bfb0538acc3a75a1ce"
+    },
+    "romfs/nativeNX/arc/player/com/f/313/wst.arc": {
+      "bytes": 75881,
+      "sha256": "9e64dd49c7dbb4a1739f02899b1e0fb75f8243f2d0924ce21d4840528d288830"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/arm.arc": {
+      "bytes": 79284,
+      "sha256": "07ec7c21776d2ece175e53f7d7493841066f4384214306669f7db53a05d6a950"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/body.arc": {
+      "bytes": 93594,
+      "sha256": "fcc092b73c1fa7f9804b8713a17cf04ae95429243e5c9c294c53dab394aae0df"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/helm.arc": {
+      "bytes": 63134,
+      "sha256": "4f2aec582b5b98e71cc8b1449d9909afa9e95b96a1d0c88440675ebed669392d"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/leg.arc": {
+      "bytes": 85639,
+      "sha256": "f3cf0dc86a4d9468277b1a7507d7f70c754a27a068c683f29334db2a920f0cbd"
+    },
+    "romfs/nativeNX/arc/player/com/f/565/wst.arc": {
+      "bytes": 82566,
+      "sha256": "34f51248f06e7cc6c5ef7655412855be19ff0531fda389e030ed2e98b831c6dc"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/arm.arc": {
+      "bytes": 79918,
+      "sha256": "fdda3373cf22374d5f6c00ab9afee2309a24ea1936934f7b359d29817520364e"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/body.arc": {
+      "bytes": 110172,
+      "sha256": "e3301712d923cdff0836602013c08f5129dacd038e1d3a5decac0ccd9bfc24b0"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/helm.arc": {
+      "bytes": 78743,
+      "sha256": "a1d928bb9f73541d852f583d52ad86e3ff550d49b4d2b5420d07ee3b52a55fa2"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/leg.arc": {
+      "bytes": 99349,
+      "sha256": "f1909b4d50377f1b18752bec7c31326da8dc2140be972e94831aeedfe841af8e"
+    },
+    "romfs/nativeNX/arc/player/com/f/690/wst.arc": {
+      "bytes": 84797,
+      "sha256": "38e399a480b6dccb829ed082b09976f28472dfc2a46b83d91f06de3f9cc5cb1d"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/arm.arc": {
+      "bytes": 56086,
+      "sha256": "41b448d3815900eb5adc1184158a990fd63e5c17836f8f5acded23dbac0189ef"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/body.arc": {
+      "bytes": 64430,
+      "sha256": "589eb441818edd478e4a6a41fdd6bcc63e5b22554d6243d834237f20f0809115"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/helm.arc": {
+      "bytes": 51488,
+      "sha256": "f6c821db1046382aecde883c600987e58043ad1e0ea86928469549a6dcd53016"
+    },
+    "romfs/nativeNX/arc/player/com/f/693/leg.arc": {
+      "bytes": 59881,
+      "sha256": "7820cdd1ace57b892df88992e8e5019425aca529071511962c783b06bed8908e"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/arm.arc": {
+      "bytes": 91013,
+      "sha256": "c88ebd9c3cbab69692f3aa9bbea5134c4e3f1f20c20b1f87a463543267e19029"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/body.arc": {
+      "bytes": 96284,
+      "sha256": "72ae4ecd00c54900eb2c726ce04d1e5cada63a4a13d9470d7a310b9d3940a6d1"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/helm.arc": {
+      "bytes": 99791,
+      "sha256": "e6242ef507225da2c15331c9bb0699fd525d511d4b5007a5bf5820e2dbbb4842"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/leg.arc": {
+      "bytes": 87433,
+      "sha256": "22d97da78e98a9faa55103191d847596ad53eb965ecf5c8a0a3561761f2306a4"
+    },
+    "romfs/nativeNX/arc/player/com/f/743/wst.arc": {
+      "bytes": 85814,
+      "sha256": "c7e7a2ec8a06b7ef18d114159a86ec89c00ecfecfb669addbc63841f1e53f99e"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/arm.arc": {
+      "bytes": 50602,
+      "sha256": "dd02b1419e13a68505308a3069731a0c815410c5c4fe669b2b9658cfd6726f06"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/body.arc": {
+      "bytes": 63678,
+      "sha256": "25db550206ea7bfd7c69315f618215c250488b5e8ba4af3a48210c5b8d02c39b"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/helm.arc": {
+      "bytes": 62997,
+      "sha256": "7799088e9c7915c24221d7915511c0a65f154cca99b0a196e55fa44b7a23f933"
+    },
+    "romfs/nativeNX/arc/player/com/f/744/leg.arc": {
+      "bytes": 67961,
+      "sha256": "268af6cb0dc404ed7248c0e7509cd2cae889a7fcd58ea58fc7ff41d6307a93ca"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/arm.arc": {
+      "bytes": 68588,
+      "sha256": "ea02950cbc6d64e4c4cd36c86d5d3a1529608d5f44e1739dea87b0ab83129937"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/body.arc": {
+      "bytes": 89098,
+      "sha256": "33048348591b3b057ea9a3603a5b04fbac48bdcf21c74397aa3754b81272a602"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/helm.arc": {
+      "bytes": 62202,
+      "sha256": "4d7c9a0f24f52a6ab360b4b1a0ea62d286b3f713188b8f82e30a710b3e72b5dc"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/leg.arc": {
+      "bytes": 75676,
+      "sha256": "ad6063c400af930276ebb818268ff10bb87808d38767f997c0a112fe725f118d"
+    },
+    "romfs/nativeNX/arc/player/com/m/247/wst.arc": {
+      "bytes": 81531,
+      "sha256": "520b9eb2984d2aa9c42edfffa8ab1ee85f60651e229010b5625231db417c15d2"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/arm.arc": {
+      "bytes": 79784,
+      "sha256": "734af665bbc5bae6f524f098380177a36a5da9035dfd02e8c11e636c89a11278"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/body.arc": {
+      "bytes": 97511,
+      "sha256": "da534dc0945556c9b658bd86792aba86f9c339012cc1cfddbd0aac38a87c9509"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/helm.arc": {
+      "bytes": 79058,
+      "sha256": "8b871bfc98161894b876a20a8bd9302ac7d66608552f712f7e72bfe8a75131d6"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/leg.arc": {
+      "bytes": 87876,
+      "sha256": "9ce8e72afca8ea0b629db8c123719d6f43c52320333302385e2cbf84f7944928"
+    },
+    "romfs/nativeNX/arc/player/com/m/313/wst.arc": {
+      "bytes": 77868,
+      "sha256": "2ddafadbd0992b7f298c1e668f372cf5b3fa32cc8d4fdb4ecba1fdd88587d003"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/arm.arc": {
+      "bytes": 84411,
+      "sha256": "69c5d560a8822f7e8b2737f52969396ed392f160b7097b8a4ab4a724074ac832"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/body.arc": {
+      "bytes": 98285,
+      "sha256": "fa899484c5f369ad0d99ed8dd77963b47b7b45bcc3470d157bb891188d8bb39a"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/helm.arc": {
+      "bytes": 79047,
+      "sha256": "fd81b303e3d63b5a6b1153cec4688f610b1b3fb3041072e9ca8674e6031498dc"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/leg.arc": {
+      "bytes": 86825,
+      "sha256": "5358a1503c8c3caa393245be970c5038853fc7d23f019502c1e4972c53a5702a"
+    },
+    "romfs/nativeNX/arc/player/com/m/565/wst.arc": {
+      "bytes": 75148,
+      "sha256": "cc8e2e4a2dc84b089f619dd2ab43d7aaf53f7b23a17b30197eb20929b3deca58"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/arm.arc": {
+      "bytes": 82797,
+      "sha256": "5c23151898e4ed1008cc4b0ac4f1c5b763fe326d1946690ec57c55c4da2f575f"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/body.arc": {
+      "bytes": 100694,
+      "sha256": "bd2cfc36ab3159d6732b245a1535032d93c8b3c8b28070bf81ea171e0882e796"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/helm.arc": {
+      "bytes": 83340,
+      "sha256": "ea630512bb39105ad06238734f266ee76cd875ca86f86741949995cc1b16cc88"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/leg.arc": {
+      "bytes": 98381,
+      "sha256": "2f117aa876c734d6bab032fec6e7b8461fa6f8560418f309836f666524fe176d"
+    },
+    "romfs/nativeNX/arc/player/com/m/690/wst.arc": {
+      "bytes": 84160,
+      "sha256": "a692dbd7b864d6d1c70a375945dc6efaf02d1047413c67fc9898fba19f5cc52a"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/arm.arc": {
+      "bytes": 54711,
+      "sha256": "fbcefa3801f35a373cf07d06915b0fdbd296f734389cbd673d5ed3af0009239c"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/body.arc": {
+      "bytes": 62520,
+      "sha256": "4d2faf15a6ed808cf33c7bfd0e369410742560cb97a95935cc70e85a34ff283f"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/helm.arc": {
+      "bytes": 51077,
+      "sha256": "dde2a6fabf27f5ab14156fb5b9b6050e5a9a73b6d1248c7c9f40366a5d9bdd2b"
+    },
+    "romfs/nativeNX/arc/player/com/m/693/leg.arc": {
+      "bytes": 57515,
+      "sha256": "5194e3ee5919b562dfbf6248a43edf9f6cf7a3d7e759b736e467fd2280b51cb3"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/arm.arc": {
+      "bytes": 90287,
+      "sha256": "7e2ee060cc28a634af535a5a5b8bbb047a71ec5a3d779330ca0b35a72deb6b98"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/body.arc": {
+      "bytes": 96074,
+      "sha256": "8e96c1f93fe98b747c137bd9276e4e7c4daa54ee20ff92ef2537d52fc54cddf0"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/helm.arc": {
+      "bytes": 95124,
+      "sha256": "526159e8281ca07bed8d102287035855291387e4825ffe0e0fb32f72e25c6325"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/leg.arc": {
+      "bytes": 79911,
+      "sha256": "f167df6f5dff3eabdd4abf17d22846373cda03d879ded257b6329957da61d4ee"
+    },
+    "romfs/nativeNX/arc/player/com/m/743/wst.arc": {
+      "bytes": 80789,
+      "sha256": "f0af19aa0739ec3de358eacc25a18ca0062013b9dfeb0a34daa6eb6d22a2b578"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/arm.arc": {
+      "bytes": 52305,
+      "sha256": "d1d7f67e743f7fadc3d79e092ca9221801d2d2ecb19545e571b6acac27a3dc2f"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/body.arc": {
+      "bytes": 67456,
+      "sha256": "005e1c069197a1ba72bf2ae7c6912f18b512527e683b2a01b430d9acf5096323"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/helm.arc": {
+      "bytes": 62848,
+      "sha256": "d66cc9ca7c275d186fe95a93c91157a3c1e3b58cff6ac941a3a89a553253ea4d"
+    },
+    "romfs/nativeNX/arc/player/com/m/744/leg.arc": {
+      "bytes": 67112,
+      "sha256": "33c85beac12ab0fe637968ebf44a9d87974ef51d3942b6db07f1e794b64a6169"
+    },
+    "romfs/nativeNX/arc/weapon/w01/131.arc": {
+      "bytes": 134595,
+      "sha256": "0002f7456540e1076fe2112aff3926a0d461cf70698c9459dfbccd2449ee3282"
+    },
+    "romfs/nativeNX/arc/weapon/w07/075.arc": {
+      "bytes": 89792,
+      "sha256": "ef129491d6efffe6ff912e538f39554ed185d3e7c2320d54099c2cc350b19733"
+    },
+    "romfs/nativeNX/arc/weapon/w07/186.arc": {
+      "bytes": 122348,
+      "sha256": "c88766d6c185b8f7572fa1663d31047129a07a67738c5d0bafb78e23fdadc623"
+    },
+    "romfs/nativeNX/arc/weapon/w12/143.arc": {
+      "bytes": 89104,
+      "sha256": "51aaa3584f936e2528bcaa8d738148647fc709d245037073760998259b4e0366"
+    },
+    "romfs/nativeNX/arc/weapon/w14/015.arc": {
+      "bytes": 122280,
+      "sha256": "66f4fffb7e18998978519813903d0f01aae6218348bbe22db0d8174c25664645"
+    },
+    "romfs/nativeNX/arc/otomo/mod/167/w.arc": {
+      "bytes": 75547,
+      "sha256": "01f074aac1032e8b0246d02d5fd6bdafe482efe4815f42ce4455b0a22c92bf22"
+    },
+    "romfs/nativeNX/arc/otomo/mod/048/w.arc": {
+      "bytes": 77895,
+      "sha256": "eb1ae4a24034a08e99bedd81f4095d92927a248b8e272564ad5f398286621685"
+    },
+    "romfs/nativeNX/arc/otomo/mod/215/w.arc": {
+      "bytes": 81405,
+      "sha256": "97bf956907625e99264f2ba529757c1dbb5b0412d8fdd3c774cf28d625a0c481"
+    },
+    "romfs/nativeNX/arc/otomo/mod/167/h.arc": {
+      "bytes": 86239,
+      "sha256": "6f9bfa4209e1d345179d01f5fdbf4fed24b1e02c333fd0fa2a8df3f5fa29ade0"
+    },
+    "romfs/nativeNX/arc/otomo/mod/167/b.arc": {
+      "bytes": 92026,
+      "sha256": "3bbaa905195463c65881d1f2d190838c4fd5638315cf06c48e9d65b4b72f329a"
+    },
+    "romfs/nativeNX/arc/otomo/mod/048/h.arc": {
+      "bytes": 83913,
+      "sha256": "51e1b160cd5b46dbe16e8848e0cd320304d3ebd0afab4ad08c3a57bb70f0b308"
+    },
+    "romfs/nativeNX/arc/otomo/mod/048/b.arc": {
+      "bytes": 102664,
+      "sha256": "e244cde73ef3b492c02c570770e8a3acfef6a723d89c7a3cd1a8d659f1d1b1f1"
+    },
+    "romfs/nativeNX/arc/otomo/mod/103/h.arc": {
+      "bytes": 83346,
+      "sha256": "db7acc445c5b642fce1d4cd18a1544d52af91e099712729374ffa3590b0a0a75"
+    },
+    "romfs/nativeNX/arc/otomo/mod/103/b.arc": {
+      "bytes": 99516,
+      "sha256": "fd9c94459d4172b19fce9befed48b533099a682eb302dd86302498840635bdaf"
+    },
+    "romfs/nativeNX/arc/otomo/mod/215/h.arc": {
+      "bytes": 89141,
+      "sha256": "dbfe244fac6a73fb1b9cdd79410c004404c7cb40664f2af5d7d0c90c695726e6"
+    },
+    "romfs/nativeNX/arc/otomo/mod/215/b.arc": {
+      "bytes": 98257,
+      "sha256": "cf5726368de5fbfb9b0536fae30c95c96d3654d46c294651ff184f5256d3edf0"
+    }
+  },
+  "older_files": {
+    "romfs/nativeNX/loc/arc/quest/q1010005.arc": {
+      "bytes": 34493,
+      "sha256": "b3c118c3ab500aa75dce03b3afd9770e14ed5b4b7f2799bffa8e7dae6c12666c"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010001.arc": {
+      "bytes": 34748,
+      "sha256": "4db03f4205c192f3b4539914b7724f82007f761352f232f5832e1ab781c15dfd"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010002.arc": {
+      "bytes": 34563,
+      "sha256": "79888a650a68e52a6bf8c09a12aaddf0130e95cf3508b96cd04692986647a77f"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010003.arc": {
+      "bytes": 34503,
+      "sha256": "194f5a0c22961539c0881a829af229ea84043629ffaf488fa29988d729b2bdc8"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010173.arc": {
+      "bytes": 34683,
+      "sha256": "744ebec5387ffcddbe6957c8435e700cfa1cb675b74b050b49f84979faa25e7d"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010169.arc": {
+      "bytes": 34748,
+      "sha256": "75c6ac1040c7a7d96b53f47aae5450672efa16b58b34edad97bab61607418aea"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010113.arc": {
+      "bytes": 34708,
+      "sha256": "8408d4dfba04c6d9bec1d5226b6703238a80bcc08803d3db52aaead803e4ff2a"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010114.arc": {
+      "bytes": 34828,
+      "sha256": "60517983ebc0adb6b53cc3a46d2c3531f6d2c377b17b0b0aafb39b875339e516"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010115.arc": {
+      "bytes": 34713,
+      "sha256": "075397237f8ce7ac6447ab3146483288253079720591b00dd83580dbdc92d52c"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010116.arc": {
+      "bytes": 34473,
+      "sha256": "0c0be12c2cda1b915918e42c7fafd34c9e91fd846c97b4454b60e86c88872992"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1010117.arc": {
+      "bytes": 34623,
+      "sha256": "233e884506a4a73e0a3da7e92c48844c2fc2cdb6c9ffcb8a369867e862c4c8ac"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1110113.arc": {
+      "bytes": 34488,
+      "sha256": "9f45ed7bda34a01fb6a9bcb48c364b87c75ee83145969d77c15d18f976254667"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1011003.arc": {
+      "bytes": 34713,
+      "sha256": "8fba46d3efff49ced2a9ff7da52dfbefcbfc03d80be7393f362b3ecea60ed464"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1011009.arc": {
+      "bytes": 34718,
+      "sha256": "dc60c41c2307e039374c1795b912df17bcce5bf96cd4d103d9187799bcd09b2d"
+    },
+    "romfs/nativeNX/loc/arc/quest/q1111007.arc": {
+      "bytes": 34548,
+      "sha256": "23b56134ab19fbc5515c9550054cb2e8fa5e7bd4b158ed90da8340f3b6889f1b"
+    },
+    "romfs/nativeNX/loc/arc/resident.arc": {
+      "bytes": 94018,
+      "sha256": "9b132654b36e72387868c711e7406799553e757ebe5f4fd575950c46c66ed287"
+    },
+    "romfs/nativeNX/eng/arc/resident_eng.arc": {
+      "bytes": 353832,
+      "sha256": "b272db1e1b474210cde2273c28c78547dc14a5509fa8395113dfff1b77c5483c"
+    },
+    "romfs/nativeNX/fre/arc/resident_fre.arc": {
+      "bytes": 336852,
+      "sha256": "575a545716bbc97e88013430f56a6c66783e7feb41ba80ffa1383f21b1685f34"
+    },
+    "romfs/nativeNX/ger/arc/resident_ger.arc": {
+      "bytes": 361103,
+      "sha256": "a7db3d0a939d2149d2b1ce33c42cc51f4bbb5600966159b333de3cc9217889eb"
+    },
+    "romfs/nativeNX/ita/arc/resident_ita.arc": {
+      "bytes": 342241,
+      "sha256": "503b12df12b165e476f648e45f650a3e211d1f14fc8f67336e596633ea51508f"
+    },
+    "romfs/nativeNX/spa/arc/resident_spa.arc": {
+      "bytes": 346425,
+      "sha256": "4f79afb4fb79a1ccb4018abff797d642559f2a66d999d4bab42aeea1390abb78"
+    },
+    "romfs/nativeNX/arc/weapon/w11/163.arc": {
+      "bytes": 128100,
+      "sha256": "44e48a4a0eedb54376a2c864e889138603d58ef67d52c651f53ec62dacac6045"
+    },
+    "manifest.txt": {
+      "bytes": 50,
+      "sha256": "ebdee4585be9ab6e1705c400e53ac2e46406be77d339fb1812b78c72c686bd14"
+    }
+  },
+  "original_model_archives": 82,
+  "model_source": "Original MHXX 3DS geometry/textures converted for MHGU; Twin Star Switch asset unchanged",
+  "proxy_fix": "MHXX hidden C6C8 meshes map to GU E4C0; generated proxy edges remain hidden"
+}
