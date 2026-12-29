@@ -210,6 +210,8 @@ for the remaining release checks.
 - SDK file reads, Forge registration and archive deserialization are simulated
   in ARM tests. These checks do not prove event-board, hunt or online behavior.
 
+Note : If you have any issue, you can contact me on discord : **bubblyak**
+
 ### Credits
 
 - Twin Star Switch model: [Aradi147 / MHGUCope](https://github.com/Aradi147/MHGUCope).
