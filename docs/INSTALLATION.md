@@ -72,26 +72,6 @@ If its build cannot load Forge NRO plugins, folder installation alone cannot
 provide this candidate's temporary quests. The optional manager is Windows-only;
 do not use it as an unverified Android workaround.
 
-## Reported Android crash: still open
-
-With mod 1.1.1, a player on Android 13 / Mali-G57 reported an abort after character
-loading when `loc/arc/resident.arc` is present, even with no other mods. Removing
-that file avoids the abort but also removes restored equipment/ticket data.
-Removing it is useful for diagnosis, not a complete installation or a fix.
-
-Please provide:
-
-- The complete `log.txt` from app startup through the abort, not just its last lines.
-- The exact APK source, version/build, package name and mod ZIP/version.
-- The device model, Android version, GPU and driver version if shown in the log.
-- Whether a fresh install of the mod alone reproduces it with copied save data.
-- If possible, a comparison log from the same setup with `resident.arc` absent.
-
-Review logs before sharing and redact personal paths, IP addresses, matchmaking
-keys and account details. Keep error codes, resource paths, addresses and the
-stack trace intact. The supplied log is retained for diagnosis. Its abort signature does not establish
-the cause; a reproducible mod-only comparison is still needed. No Android fix is claimed.
-
 ## Saves, upgrades and removal
 
 In default mode, the plugin supplies quests in memory. It does not write quest
