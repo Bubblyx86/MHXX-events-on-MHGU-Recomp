@@ -1,1 +1,0 @@
-powershell -ExecutionPolicy Bypass -File Installer.ps1

@@ -1,0 +1,187 @@
+{
+  "format": "mhxx-permanent-quests-v1",
+  "version": "2.0.0-rc.1",
+  "quests": [
+    {
+      "id": 1010005,
+      "catalog": 725,
+      "flag_offset": 45828,
+      "flag_mask": 1,
+      "path": "quests/1010005.bin",
+      "sha256": "42dcd73f8c45f69bbb5e3fb5034e552b239b1e406c940b0138cadc64a30c8f30",
+      "legacy_sha256": [
+        "b3811ab29726bcef5fcbb7bc73575f4012729ed1cc90bbf98096a2c6df54c2c9"
+      ],
+      "title": "USJ: Dance of Two Kirin"
+    },
+    {
+      "id": 1010001,
+      "catalog": 637,
+      "flag_offset": 45817,
+      "flag_mask": 1,
+      "path": "quests/1010001.bin",
+      "sha256": "2ece8b896427e60b0bd7cd925afdf76b4033119983df8f8afb2b1c1b2bba7f24",
+      "legacy_sha256": [
+        "471f2f91577ed97dca6d41b3a2a2be83a293f74d1c93b4af551bc03d9ddc41a8"
+      ],
+      "title": "USJ: Giant Glavenus Showdown"
+    },
+    {
+      "id": 1010002,
+      "catalog": 638,
+      "flag_offset": 45817,
+      "flag_mask": 2,
+      "path": "quests/1010002.bin",
+      "sha256": "25852d7f4db27c157a97c528c391b9008b55e2764ea18d55caa6dfd33b7fe4e9",
+      "legacy_sha256": [
+        "7221276072adf3b0a499f5955585b0d1947033ba5664e697ab8aae78441acfd4"
+      ],
+      "title": "Sanrio: Let's Get Lazy"
+    },
+    {
+      "id": 1010003,
+      "catalog": 639,
+      "flag_offset": 45817,
+      "flag_mask": 4,
+      "path": "quests/1010003.bin",
+      "sha256": "9dbc3330d212d96402679097d18d10e9531b8ff6f5c42f3f303a3dcefceefc89",
+      "legacy_sha256": [
+        "dff07b922cbe7b4c77befc2c9ae0b3b9a19963de2406f0bd2c8d50a6d6527a5a"
+      ],
+      "title": "Capcom: Burning Spirits"
+    },
+    {
+      "id": 1010173,
+      "catalog": 727,
+      "flag_offset": 45828,
+      "flag_mask": 4,
+      "path": "quests/1010173.bin",
+      "sha256": "1658d8b75e5f754022ae02defae67d56977dc60f1bb1ed734abcfd80a0b9a730",
+      "legacy_sha256": [
+        "be068141606d834fcab4bdb411108261684e456b7a5af27b2781d3be39daa601"
+      ],
+      "title": "USJ: Trail of the Shining Star"
+    },
+    {
+      "id": 1010169,
+      "catalog": 728,
+      "flag_offset": 45828,
+      "flag_mask": 8,
+      "path": "quests/1010169.bin",
+      "sha256": "da36cd0a9997a6087c6a3f86862a652adbe7d14f4dc18b3500ff925bd7cc9dc5",
+      "legacy_sha256": [
+        "b5b39305b630247f2f6ccbecbe33cd9125c416a346eeea628402e6beb25753f3"
+      ],
+      "title": "Sanrio: Embraced by Crimson Flames"
+    },
+    {
+      "id": 1010113,
+      "catalog": 653,
+      "flag_offset": 45819,
+      "flag_mask": 1,
+      "path": "quests/1010113.bin",
+      "sha256": "d6369f98b46145901582b4706cb06de073304e6a54628391f8ab1e6b4a956036",
+      "legacy_sha256": [
+        "1d64ee367dc0e85f7a6294611377d99300e0480f9ef89e86bad22559ae905c01"
+      ],
+      "title": "USJ: A Splendid Dance"
+    },
+    {
+      "id": 1010114,
+      "catalog": 654,
+      "flag_offset": 45819,
+      "flag_mask": 2,
+      "path": "quests/1010114.bin",
+      "sha256": "f5bd1c1970ef09f24c4075b5f4a5d5bd1525e48ac7b9411ac262713dd5ccfc3c",
+      "legacy_sha256": [
+        "03fc246aba3406527ee822e0bd8deb5cd02cb2bd89a75e352584ece5ca6b178a"
+      ],
+      "title": "USJ: Surging Lightning, Raging Flames"
+    },
+    {
+      "id": 1010115,
+      "catalog": 655,
+      "flag_offset": 45819,
+      "flag_mask": 4,
+      "path": "quests/1010115.bin",
+      "sha256": "f024e252e0b0038eeb6cfd7c85d07513c3dcd37ad4e7cc53268858c3a775bb8c",
+      "legacy_sha256": [
+        "33ab3b1de9daf40759ef1fdfb908262329b465d5f51192db7f6cbe9ee5d256ca",
+        "c2d99be360ff5549009752c7430ba431d9ddb2b4e4be2c8b243befeed61bd8dd"
+      ],
+      "title": "USJ: A Dream of Ice and Fire"
+    },
+    {
+      "id": 1010116,
+      "catalog": 656,
+      "flag_offset": 45819,
+      "flag_mask": 8,
+      "path": "quests/1010116.bin",
+      "sha256": "932e4f881cca92d3e53f022ce13c95f792aedf27aef7e45e1f7bac1c11324496",
+      "legacy_sha256": [
+        "5699a65917b1edf31eb5593d7942ae89f25ad281ed93c4a573de917d894397a0"
+      ],
+      "title": "Sanrio: Save the Fish!"
+    },
+    {
+      "id": 1010117,
+      "catalog": 657,
+      "flag_offset": 45819,
+      "flag_mask": 16,
+      "path": "quests/1010117.bin",
+      "sha256": "e85723c49426a6eb2c109765c554b2a3c04f799674bdac945b8f999f112d4699",
+      "legacy_sha256": [
+        "87f507dcccebcc2c5faa31a9cbd0a71e2cf267a4cb27fbfb63b96ebca3219691"
+      ],
+      "title": "Macross Delta: New Valkyries"
+    },
+    {
+      "id": 1110113,
+      "catalog": 794,
+      "flag_offset": 45836,
+      "flag_mask": 32,
+      "path": "quests/1110113.bin",
+      "sha256": "b83a99415b4ecbe14f2703f4a5c306d28397b353dead6ee548b1dcafff4c67c2",
+      "legacy_sha256": [
+        "b307381b0adc77212f4be72763575b6ed2676af27924e7763b023464efd137d6"
+      ],
+      "title": "Sanrio: Let's Get Lazy, Meow"
+    },
+    {
+      "id": 1011003,
+      "catalog": 737,
+      "flag_offset": 45829,
+      "flag_mask": 16,
+      "path": "quests/1011003.bin",
+      "sha256": "599595d216ce281f4abcd8059db73d0c8ffd5b448597ea295816c226f650b964",
+      "legacy_sha256": [
+        "12a55fa6968e6fe90a15940ee9bed265d5ae27e742d3e63526d49a0f97613608"
+      ],
+      "title": "Hunter x Hunter: The Final Exam"
+    },
+    {
+      "id": 1011009,
+      "catalog": 742,
+      "flag_offset": 45830,
+      "flag_mask": 2,
+      "path": "quests/1011009.bin",
+      "sha256": "3c8d31c131db1e0eebbecafa8a17a8b5aaae0f42c060a7701c79f435cba97cb0",
+      "legacy_sha256": [
+        "fef1da3f41876e9d93e9f1f5b005da217bf29489cacb2b6ef95924edec50584a"
+      ],
+      "title": "USJ: Storm over the Sacred Pinnacle"
+    },
+    {
+      "id": 1111007,
+      "catalog": 784,
+      "flag_offset": 45835,
+      "flag_mask": 8,
+      "path": "quests/1111007.bin",
+      "sha256": "5b73c03fcb0f9855dbf89c31507ae6569b5c634ebb8a6df4b976f928f32bc924",
+      "legacy_sha256": [
+        "08b694f7277a318eeffba64090364b308c661f5942d552e59a4d3aab8e9654a5"
+      ],
+      "title": "USJ: Rampaging Horns"
+    }
+  ]
+}

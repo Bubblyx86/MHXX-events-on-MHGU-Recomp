@@ -1,0 +1,313 @@
+{
+  "version": "2.0.0-rc.1",
+  "mod_folder": "mhxx-usj-restoration",
+  "quests": [
+    {
+      "id": 1010005,
+      "title": "USJ: Dance of Two Kirin",
+      "crc32": 1445407930,
+      "bytes": 3650,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010001,
+      "title": "USJ: Giant Glavenus Showdown",
+      "crc32": 971634032,
+      "bytes": 4940,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010002,
+      "title": "Sanrio: Let's Get Lazy",
+      "crc32": 1857320766,
+      "bytes": 5636,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010003,
+      "title": "Capcom: Burning Spirits",
+      "crc32": 1864990259,
+      "bytes": 4673,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010173,
+      "title": "USJ: Trail of the Shining Star",
+      "crc32": 954681145,
+      "bytes": 4361,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010169,
+      "title": "Sanrio: Embraced by Crimson Flames",
+      "crc32": 68364709,
+      "bytes": 4944,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010113,
+      "title": "USJ: A Splendid Dance",
+      "crc32": 781250884,
+      "bytes": 4144,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010114,
+      "title": "USJ: Surging Lightning, Raging Flames",
+      "crc32": 568039198,
+      "bytes": 4253,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010115,
+      "title": "USJ: A Dream of Ice and Fire",
+      "crc32": 26698116,
+      "bytes": 4192,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010116,
+      "title": "Sanrio: Save the Fish!",
+      "crc32": 2860738197,
+      "bytes": 4908,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1010117,
+      "title": "Macross Delta: New Valkyries",
+      "crc32": 2043229368,
+      "bytes": 4089,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1110113,
+      "title": "Sanrio: Let's Get Lazy, Meow",
+      "crc32": 4094173939,
+      "bytes": 5839,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1011003,
+      "title": "Hunter x Hunter: The Final Exam",
+      "crc32": 1051379133,
+      "bytes": 5171,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1011009,
+      "title": "USJ: Storm over the Sacred Pinnacle",
+      "crc32": 631613962,
+      "bytes": 4030,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    },
+    {
+      "id": 1111007,
+      "title": "USJ: Rampaging Horns",
+      "crc32": 1002858954,
+      "bytes": 3906,
+      "gameplay_resources_unchanged": true,
+      "final_resource_is_quest_data": true
+    }
+  ],
+  "starlight_proxy_fix": {
+    "path": "romfs/nativeNX/arc/weapon/w07/075.arc",
+    "before_sha256": "ef129491d6efffe6ff912e538f39554ed185d3e7c2320d54099c2cc350b19733",
+    "sha256": "56e59b7b4d71e504e1ff640ee27b082b09be76198808e90b41aed255d33e0d7c",
+    "hidden_meshes": [
+      {
+        "resource": "weapon\\w07\\swo075\\ken075",
+        "mesh": 11,
+        "group": 100,
+        "previous_draw_mode": "E4C0",
+        "previous_index_count": 128
+      },
+      {
+        "resource": "weapon\\w07\\swo075\\saya075",
+        "mesh": 1,
+        "group": 100,
+        "previous_draw_mode": "E4C0",
+        "previous_index_count": 60
+      }
+    ],
+    "textures_unchanged": true,
+    "visual_confirmation_pending": true
+  },
+  "palico_proxy_fixes": [
+    {
+      "path": "romfs/nativeNX/arc/otomo/mod/048/b.arc",
+      "before_sha256": "e244cde73ef3b492c02c570770e8a3acfef6a723d89c7a3cd1a8d659f1d1b1f1",
+      "sha256": "81a2b98eb696fdbf04e0e2ddf9ff993fd51b6957a17b0de4299768f5f642e2c0",
+      "hidden_meshes": [
+        {
+          "resource": "otomo\\mod\\ot048\\o_body048",
+          "mesh": 5,
+          "source_draw_mode": "EEDA",
+          "previous_draw_mode": "E4C0",
+          "vertices": 110,
+          "indices": 318
+        }
+      ],
+      "non_model_resources_unchanged": true,
+      "visual_confirmation_pending": true
+    },
+    {
+      "path": "romfs/nativeNX/arc/otomo/mod/103/b.arc",
+      "before_sha256": "fd9c94459d4172b19fce9befed48b533099a682eb302dd86302498840635bdaf",
+      "sha256": "8c6e4d2a8edd7b965599f6615543a7c3f1d47111f183832bde4135e309bbd7a1",
+      "hidden_meshes": [
+        {
+          "resource": "otomo\\mod\\ot103\\o_body103",
+          "mesh": 5,
+          "source_draw_mode": "EEDA",
+          "previous_draw_mode": "E4C0",
+          "vertices": 110,
+          "indices": 318
+        }
+      ],
+      "non_model_resources_unchanged": true,
+      "visual_confirmation_pending": true
+    }
+  ],
+  "flame_katana_proxy_fix": {
+    "path": "romfs/nativeNX/arc/weapon/w07/186.arc",
+    "before_sha256": "c88766d6c185b8f7572fa1663d31047129a07a67738c5d0bafb78e23fdadc623",
+    "sha256": "c429aeb12d5aff0c23c254fa29929e99d83ae4872ad5c1657b33d95d72e7f7bc",
+    "hidden_meshes": [
+      {
+        "resource": "weapon\\w07\\swo186\\ken186",
+        "mesh": 3,
+        "source_draw_mode": "E6C8",
+        "previous_draw_mode": "E4C0",
+        "previous_index_count": 209
+      },
+      {
+        "resource": "weapon\\w07\\swo186\\saya186",
+        "mesh": 2,
+        "source_draw_mode": "C6C8",
+        "previous_draw_mode": "EFFF",
+        "previous_index_count": 67
+      }
+    ],
+    "non_model_resources_unchanged": true,
+    "visible_model_bytes_unchanged": true,
+    "visual_confirmation_pending": true
+  },
+  "magical_baton_restoration": {
+    "model_path": "romfs/nativeNX/arc/otomo/mod/103/w.arc",
+    "model_id": 103,
+    "equipment_id": 266,
+    "stats_and_recipes_unchanged": true,
+    "existing_sound_fallback_retained": true,
+    "conversion": {
+      "path": "arc/otomo/mod/103/w.arc",
+      "source_sha256": "8fd3644a33bbc69822a3e1aa36d902571d96a3640563521826049a11e4fdfe26",
+      "sha256": "2e257761bbf1c9faf6e7983fedf4cec06bdfdb5b23b1debb02f26b5cb5226d33",
+      "bytes": 56801,
+      "original_geometry_and_rig_preserved": true,
+      "materials": [
+        {
+          "name": "XfB__E_m00_we103_env_",
+          "material_type": 0,
+          "selection": "exact (101)",
+          "source_animation_bytes": 0,
+          "converted_animation_bytes": 0,
+          "smooth_glow_pulse": false,
+          "slots": {
+            "tAlbedoMap": 1,
+            "tSphereMap": 3,
+            "tSpecularMap": 2
+          }
+        },
+        {
+          "name": "XfB_W_0__m10_we103_add_",
+          "material_type": 10,
+          "selection": "Native GU type-10 additive weapon material",
+          "source_animation_bytes": 92,
+          "converted_animation_bytes": 432,
+          "smooth_glow_pulse": true,
+          "slots": {
+            "tAlbedoMap": 1,
+            "tSphereMap": 0,
+            "tSpecularMap": 0
+          }
+        },
+        {
+          "name": "XfB_0__m01_we103_add01",
+          "material_type": 1,
+          "selection": "exact (166)",
+          "source_animation_bytes": 0,
+          "converted_animation_bytes": 364,
+          "smooth_glow_pulse": true,
+          "slots": {
+            "tAlbedoMap": 1,
+            "tSphereMap": 4,
+            "tSpecularMap": 0
+          }
+        }
+      ],
+      "hidden_proxies": [
+        {
+          "mesh": 2,
+          "source_draw_mode": "0xeeda",
+          "vertices": 18
+        }
+      ],
+      "checks": "meshes 6 envelopes 6 = 6 | max err pos 1.52e-05 (1 step = 3.05e-05) weights 0.0000 uv 0.0002 | index buffer identical False | bones/matrices/remap identical True\n",
+      "visual_validation_pending": true
+    },
+    "visual_validation_pending": true
+  },
+  "nyatfire_fit": {
+    "path": "romfs/nativeNX/arc/otomo/mod/215/h.arc",
+    "before_sha256": "dbfe244fac6a73fb1b9cdd79410c004404c7cb40664f2af5d7d0c90c695726e6",
+    "sha256": "4544b468374cbea73fa450da4c65994bf3855186a7f004d52596a0a762547a86",
+    "adjustment": {
+      "requested_translation": [
+        0.0,
+        -2.0,
+        4.0
+      ],
+      "actual_translation": [
+        0.0,
+        -2.0015410513125076,
+        3.999889852144453
+      ],
+      "moved_meshes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "changed_vertex_positions": 1029,
+      "face_vertices_preserved": true,
+      "rig_weights_textures_and_physics_preserved": true,
+      "visual_confirmation_pending": true
+    },
+    "affected_equipment": [
+      "F Nyatfire Kasa",
+      "F Nyatfire Kasa+",
+      "F Nyatfire Kasa Z"
+    ]
+  },
+  "automated_arm_tests": 11,
+  "automated_manager_checks": 15,
+  "in_game_validation": false,
+  "default_mode": "Virtual quests; no save-file edits",
+  "permanent_mode": "Separate optional Windows GUI; game must be closed",
+  "online_dummy_fix_verified": false,
+  "source_files": "See the GitHub repository src/ and tools/ folders"
+}
